@@ -16,3 +16,5 @@ On a `v.*` tag, a GitHub action runs that creates a Release Zip, and also publis
 ## Testing a ScriptCraft Modular Architecture Plugin using the MagikCraft releases
 
 For an example of using these images in a GitHub Action to test your package, take a look at the workflow in [this fork](https://github.com/Magikcraft/jx/blob/magikcraft-integration/.github/workflows/test.yml) of [@hb432's JX library](https://github.com/hb432/jx).
+
+It uses ideas from [this article](https://medium.com/8fit-tech-blog/github-actions-running-javascript-unit-tests-on-docker-20e2426ddc1), and a GitHub matrix build, to test the package on MagikCraft on several different server / JVM combos.
