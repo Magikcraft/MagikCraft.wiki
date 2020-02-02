@@ -1,0 +1,14 @@
+Welcome to the MagikCraft wiki!
+
+
+Here is how everything gets built:
+
+## Base MC images
+
+The [base docker images](https://hub.docker.com/repository/docker/magikcraft/minecraft) are built from the [magikcraft/minecraft](https://github.com/Magikcraft/minecraft) repo via a Docker automated build on git push. 
+
+Different MC server / JVM combos are in different branches in that repo. They have only the MC server, and in the case of the Nukkit server, a recent build of Pokkit from [our fork](https://github.com/Magikcraft/Pokkit) (which tracks [PetteriM1/Pokkit](https://github.com/PetteriM1/Pokkit).
+
+## MagikCraft releases
+
+On a `v.*` tag, a GitHub action runs that creates a Release Zip, and also publishes images to Docker Hub as [magikcraft/magikcraft](https://hub.docker.com/repository/docker/magikcraft/magikcraft). These are based on the magikcraft/minecraft image and have the latest release of MagikCraft in them.
