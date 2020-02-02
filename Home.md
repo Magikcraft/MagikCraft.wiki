@@ -12,3 +12,7 @@ Different MC server / JVM combos are in different branches in that repo. They ha
 ## MagikCraft releases
 
 On a `v.*` tag, a GitHub action runs that creates a Release Zip, and also publishes images to Docker Hub as [magikcraft/magikcraft](https://hub.docker.com/repository/docker/magikcraft/magikcraft). These are based on the magikcraft/minecraft image and have the latest release of MagikCraft in them.
+
+## Testing a ScriptCraft Modular Architecture Plugin using the MagikCraft releases
+
+For an example of using these images in a GitHub Action to test your package, take a look at the workflow in [this fork](https://github.com/Magikcraft/jx/blob/magikcraft-integration/.github/workflows/test.yml) of [@hb432's JX library](https://github.com/hb432/jx).
